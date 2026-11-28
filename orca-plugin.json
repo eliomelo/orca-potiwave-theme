@@ -1,0 +1,59 @@
+{
+  "manifestVersion": 2,
+  "id": "potiwave-theme",
+  "publisher": "eliomelo",
+  "name": "PotiWave",
+  "version": "1.0.1",
+  "execution": "data",
+  "description": "Neon synthwave themes for Orca: a near-black dark theme and a soft lavender light theme, with matching syntax and terminal colors. Inspired by SynthWave '84.",
+  "license": "MIT",
+  "repository": "https://github.com/eliomelo/orca-potiwave-theme",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "potiwave",
+        "title": "PotiWave",
+        "path": "themes/potiwave.json"
+      },
+      {
+        "id": "potiwave-light",
+        "title": "PotiWave Light",
+        "path": "themes/potiwave-light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "potiwave",
+        "title": "PotiWave",
+        "path": "terminal/potiwave.json"
+      },
+      {
+        "id": "potiwave-light",
+        "title": "PotiWave Light",
+        "path": "terminal/potiwave-light.json"
+      }
+    ]
+  },
+  "capabilities": [],
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "The near-black PotiWave theme and the lavender PotiWave Light theme side by side on a TypeScript file, with a striped neon sun"
+  },
+  "screenshots": [
+    {
+      "path": "images/dark.png",
+      "alt": "PotiWave on the editor and file tree, with the PotiWave terminal colors below",
+      "caption": "PotiWave",
+      "theme": "dark"
+    },
+    {
+      "path": "images/light.png",
+      "alt": "PotiWave Light on the same file, with the PotiWave Light terminal colors below",
+      "caption": "PotiWave Light",
+      "theme": "light"
+    }
+  ]
+}
